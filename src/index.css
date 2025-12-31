@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root {
+  --bg-main: #0b0f0e;        /* deep black-green */
+  --bg-card: #111716;
+  --text-primary: #e5e4e2;  /* ivory white */
+  --accent-gold: #bfa76f;   /* old money gold */
+  --accent-olive: #6e7f5c;
+  --border-soft: #2a2f2e;
+}

@@ -1,0 +1,21 @@
+/* Default = Dark Old Money */
+html {
+  --bg: #0b0f0e;
+  --card: #111716;
+  --text: #e5e4e2;
+  --accent: #bfa76f;
+}
+
+/* Light Old Money */
+html.light {
+  --bg: #f5f4f0;
+  --card: #ffffff;
+  --text: #1c1c1c;
+  --accent: #bfa76f;
+}
+
+/* Apply globally */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
